@@ -1,0 +1,2 @@
+This legacy filename is retained for notebook compatibility. The content is synthetic and describes no real manufacturer's product.
+Aurora Demo GPU is an example of a fictional accelerator with a notional 12 GB memory capacity. Prices and stock are illustrative only.

@@ -1,0 +1,11 @@
+{
+  "categoria": "gpu",
+  "almacen": "demo",
+  "productos": [
+    {
+      "id": "DEMO-G1",
+      "nombre": "Aurora Demo GPU",
+      "stock": 3
+    }
+  ]
+}

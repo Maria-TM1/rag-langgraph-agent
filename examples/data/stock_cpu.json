@@ -1,0 +1,11 @@
+{
+  "categoria": "cpu",
+  "almacen": "demo",
+  "productos": [
+    {
+      "id": "DEMO-C1",
+      "nombre": "Aurora Demo CPU",
+      "stock": 5
+    }
+  ]
+}

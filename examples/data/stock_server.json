@@ -1,0 +1,11 @@
+{
+  "categoria": "server",
+  "almacen": "demo",
+  "productos": [
+    {
+      "id": "DEMO-S1",
+      "nombre": "Aurora Demo Server",
+      "stock": 2
+    }
+  ]
+}
